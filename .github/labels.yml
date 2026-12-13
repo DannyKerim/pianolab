@@ -1,0 +1,17 @@
+# Fuente de verdad de las etiquetas del repositorio.
+- { name: 'fase:0', color: 'ededed', description: 'Cimientos y repositorio' }
+- { name: 'fase:1', color: 'c5def5', description: 'Laboratorio I: triadas e intervalos' }
+- { name: 'fase:2', color: 'bfd4f2', description: 'Armonía funcional' }
+- { name: 'fase:3', color: 'd4c5f9', description: 'MIDI y primer bucle de validación' }
+- { name: 'fase:4', color: 'f9d0c4', description: 'Escucha por micrófono y calibración' }
+- { name: 'fase:5', color: 'fef2c0', description: 'Canciones y banda fantasma' }
+- { name: 'fase:6', color: 'fad8c7', description: 'Práctica guiada y puntuación' }
+- { name: 'fase:7', color: 'c2e0c6', description: 'Progreso y pulido para la 1.0' }
+- { name: 'fase:8', color: 'e6e6e6', description: 'Experimental' }
+- { name: 'tipo:feat', color: '0e8a16', description: 'Funcionalidad nueva' }
+- { name: 'tipo:bug', color: 'd73a4a', description: 'Algo no funciona' }
+- { name: 'tipo:docs', color: '0075ca', description: 'Documentación' }
+- { name: 'tipo:chore', color: 'cfd3d7', description: 'Mantenimiento y configuración' }
+- { name: 'modelo:haiku', color: '7fdbca', description: 'Implementado con Haiku 5.5' }
+- { name: 'modelo:sonnet', color: '5319e7', description: 'Implementado con Sonnet 5.5' }
+- { name: 'modelo:opus', color: 'b60205', description: 'Implementado con Opus 5.5' }

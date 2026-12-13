@@ -1,0 +1,12 @@
+{title: Blues de 12 compases en Do}
+{artist: PianoLab}
+{key: C}
+{style: blues}
+{tempo: 110}
+{time: 4/4}
+
+{start_of_grid: Blues}
+| C7 | F7 | C7 | C7 |
+| F7 | F7 | C7 | C7 |
+| G7 | F7 | C7 | G7 |
+{end_of_grid}

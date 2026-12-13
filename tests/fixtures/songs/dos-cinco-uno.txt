@@ -1,0 +1,8 @@
+{title: Dos cinco uno}
+{artist: PianoLab}
+{key: C}
+{style: blues}
+{tempo: 90}
+
+| Dm7 | G7 | Cmaj7 | Cmaj7 |
+| Am7 D7 | Dm7 G7 | Cmaj7 A7 | Dm7 G7 |

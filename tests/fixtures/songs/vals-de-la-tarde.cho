@@ -1,0 +1,16 @@
+{title: Vals de la tarde}
+{artist: PianoLab}
+{key: F}
+{style: vals}
+{tempo: 132}
+{time: 3/4}
+
+{start_of_verse}
+[Fmaj7]Gira la [Gm7]tarde en tres [C7]tiempos
+[Fmaj7]vuelve la [D7]luz a su [Gm7]sitio [C7]
+{end_of_verse}
+
+{start_of_chorus}
+[F]Uno, dos, [Bb]tres
+[C7]uno, dos, [F]tres
+{end_of_chorus}

@@ -1,0 +1,14 @@
+{title: Canon en Re}
+{artist: Johann Pachelbel}
+{key: D}
+{style: clasico}
+{tempo: 60}
+{time: 4/4}
+
+Tema:
+| D | A/C# | Bm | F#m/A |
+| G | D/F# | G | A |
+
+Variación:
+| D | A | Bm | F#m |
+| G | D | G | A |

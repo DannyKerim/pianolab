@@ -1,0 +1,10 @@
+{title: Blues menor en La}
+{artist: PianoLab}
+{key: Am}
+{style: blues}
+{tempo: 100}
+{time: 4/4}
+
+| Am | % | Am | N.C. |
+| Dm | % | Am | % |
+| F | E7 | Am | E7 |

@@ -1,0 +1,33 @@
+name: Funcionalidad
+description: Una tarea de desarrollo de una fase del plan.
+labels: ['tipo:feat']
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: Qué debe poder hacer el usuario cuando esto esté terminado.
+    validations:
+      required: true
+  - type: textarea
+    id: alcance
+    attributes:
+      label: Alcance
+      description: Qué incluye y qué queda fuera.
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      description: Lista verificable.
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: dropdown
+    id: modelo
+    attributes:
+      label: Modelo recomendado
+      options:
+        - Haiku 5.5
+        - Sonnet 5.5
+        - Opus 5.5

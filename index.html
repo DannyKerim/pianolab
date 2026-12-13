@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>PianoLab</title>
+    <meta
+      name="description"
+      content="Aprende piano con acordes: visualízalos, entiéndelos y tócalos."
+    />
+    <meta name="theme-color" content="#f6f7fb" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/icon.svg" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
+    <script>
+      // Aplica el tema antes del primer pintado para evitar el parpadeo.
+      // La lógica equivalente vive en src/ui/theme/theme.ts; mantener ambas sincronizadas.
+      (function () {
+        var dark = false;
+        try {
+          var pref = localStorage.getItem('pianolab:theme');
+          dark =
+            pref === 'dark' ||
+            (pref !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        } catch (e) {
+          dark = false;
+        }
+        var theme = dark ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0f1117' : '#f6f7fb');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

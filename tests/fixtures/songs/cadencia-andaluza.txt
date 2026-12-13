@@ -1,0 +1,9 @@
+{title: Cadencia andaluza}
+{artist: PianoLab}
+{key: Am}
+{style: pop}
+{tempo: 100}
+
+Cadencia:
+| Am | G | F | E |
+| Am | G | F | E |

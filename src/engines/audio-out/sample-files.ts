@@ -1,0 +1,20 @@
+/** Archivos de public/samples/piano/: una nota cada tercera menor entre Do2 y Do6. */
+export const PIANO_SAMPLE_FILES = [
+  'C2.mp3',
+  'Ds2.mp3',
+  'Fs2.mp3',
+  'A2.mp3',
+  'C3.mp3',
+  'Ds3.mp3',
+  'Fs3.mp3',
+  'A3.mp3',
+  'C4.mp3',
+  'Ds4.mp3',
+  'Fs4.mp3',
+  'A4.mp3',
+  'C5.mp3',
+  'Ds5.mp3',
+  'Fs5.mp3',
+  'A5.mp3',
+  'C6.mp3',
+] as const;

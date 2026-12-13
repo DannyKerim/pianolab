@@ -1,0 +1,18 @@
+{title: Cuatro acordes}
+{artist: PianoLab}
+{key: C}
+{style: pop}
+{tempo: 100}
+{time: 4/4}
+{chords_per_bar: 2}
+
+{start_of_verse}
+[C]Salgo a la [G]calle sin [Am]rumbo [F]fijo
+[C]Cuento los [G]pasos del [F]día [C]
+{end_of_verse}
+
+{chords_per_bar: 1}
+{start_of_chorus}
+[F]Toca tu [C]canción
+[G]Sigue el [Am]compás
+{end_of_chorus}

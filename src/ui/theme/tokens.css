@@ -1,0 +1,112 @@
+/*
+ * Tokens de diseño de PianoLab (apartado 6.2 del plan).
+ * Todos los colores de la UI salen de aquí. El tema se elige con data-theme en <html>.
+ * Si cambia --pl-bg, actualizar THEME_COLORS en theme.ts, index.html y el manifest.
+ */
+:root {
+  color-scheme: light;
+
+  /* Superficies y texto */
+  --pl-bg: #f6f7fb;
+  --pl-surface: #ffffff;
+  --pl-surface-2: #eceef5;
+  --pl-line: #dcdfe9;
+  --pl-fg: #161925;
+  --pl-muted: #586079;
+  --pl-accent: #4f3fd6;
+  --pl-accent-soft: #e6e3fb;
+  --pl-on-accent: #ffffff;
+
+  /* Teclado */
+  --pl-key-white: #fdfdfe;
+  --pl-key-black: #1b1d24;
+  --pl-key-pressed: #c9c4f5;
+  --pl-key-target: #4f3fd6;
+
+  /* Intervalos dentro del acorde */
+  --pl-int-root: #d97706;
+  --pl-int-third: #059669;
+  --pl-int-fifth: #2563eb;
+  --pl-int-seventh: #c026d3;
+  --pl-int-ext: #64748b;
+  --pl-int-bass: #0f766e;
+
+  /* Funciones armónicas */
+  --pl-fn-tonic: #16a34a;
+  --pl-fn-subdominant: #0284c7;
+  --pl-fn-dominant: #dc2626;
+  --pl-fn-relative: #7c3aed;
+  --pl-fn-borrowed: #ca8a04;
+
+  /*
+   * Manos: naranja la derecha y cian la izquierda, como en las partituras de acordes (ADR 0029).
+   * El estado nunca va solo en el color: lleva siempre símbolo. `-ink` es la variante para texto.
+   */
+  --pl-hand-right: #f39a1e;
+  --pl-hand-left: #1fb2d4;
+  --pl-hand-right-ink: #c2410c;
+  --pl-hand-left-ink: #0e7490;
+
+  /* Pentagrama */
+  --pl-staff-paper: #ffffff;
+  --pl-staff-ink: #16181d;
+  --pl-staff-lyric: #7b8194;
+  --pl-staff-pill-ink: #ffffff;
+
+  /* Estados de validación */
+  --pl-ok: #15803d;
+  --pl-partial: #b45309;
+  --pl-error: #b91c1c;
+  --pl-neutral: #64748b;
+
+  --pl-shadow: 0 1px 2px rgb(22 25 37 / 0.06), 0 4px 16px rgb(22 25 37 / 0.06);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --pl-bg: #0f1117;
+  --pl-surface: #171a23;
+  --pl-surface-2: #212534;
+  --pl-line: #2d3244;
+  --pl-fg: #eceef5;
+  --pl-muted: #9aa2bb;
+  --pl-accent: #9b8fff;
+  --pl-accent-soft: #2a2550;
+  --pl-on-accent: #0f1117;
+
+  --pl-key-white: #d8dbe6;
+  --pl-key-black: #08090c;
+  --pl-key-pressed: #8a80e8;
+  --pl-key-target: #9b8fff;
+
+  --pl-int-root: #fbbf24;
+  --pl-int-third: #34d399;
+  --pl-int-fifth: #60a5fa;
+  --pl-int-seventh: #e879f9;
+  --pl-int-ext: #94a3b8;
+  --pl-int-bass: #2dd4bf;
+
+  --pl-fn-tonic: #4ade80;
+  --pl-fn-subdominant: #38bdf8;
+  --pl-fn-dominant: #f87171;
+  --pl-fn-relative: #a78bfa;
+  --pl-fn-borrowed: #facc15;
+
+  --pl-hand-right: #f6a945;
+  --pl-hand-left: #3cc6e6;
+  --pl-hand-right-ink: #fdba74;
+  --pl-hand-left-ink: #67e8f9;
+
+  --pl-staff-paper: #1b1f2b;
+  --pl-staff-ink: #e8eaf2;
+  --pl-staff-lyric: #9aa2bb;
+  --pl-staff-pill-ink: #11131a;
+
+  --pl-ok: #4ade80;
+  --pl-partial: #fbbf24;
+  --pl-error: #f87171;
+  --pl-neutral: #94a3b8;
+
+  --pl-shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 16px rgb(0 0 0 / 0.3);
+}

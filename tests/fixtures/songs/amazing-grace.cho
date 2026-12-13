@@ -1,0 +1,16 @@
+{title: Amazing Grace}
+{artist: Tradicional}
+{key: G}
+{style: balada}
+{tempo: 84}
+{time: 3/4}
+
+{start_of_verse: Verso 1}
+A-[G]mazing [G]grace, how [C]sweet the [G]sound
+That [G/B]saved a [Em]wretch like [D]me
+{end_of_verse}
+
+{start_of_verse: Verso 2}
+I [G]once was [G/B]lost but [C]now am [G]found
+Was [G]blind but [D]now I [G]see
+{end_of_verse}

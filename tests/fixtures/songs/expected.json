@@ -1,0 +1,349 @@
+{
+  "_comment": "Lo que debe salir del parser. Los compases van separados por barras y los acordes de un compás por espacios, con el símbolo tal como está escrito.",
+  "songs": [
+    {
+      "file": "amazing-grace.cho",
+      "title": "Amazing Grace",
+      "artist": "Tradicional",
+      "key": "G",
+      "tempo": 84,
+      "time": "3/4",
+      "sections": [
+        {
+          "name": "Verso 1",
+          "bars": "G | G | C | G | G/B | Em | D"
+        },
+        {
+          "name": "Verso 2",
+          "bars": "G | G/B | C | G | G | D | G"
+        }
+      ],
+      "style": "balada"
+    },
+    {
+      "file": "noche-de-paz.cho",
+      "title": "Noche de paz",
+      "artist": "Tradicional",
+      "key": "C",
+      "tempo": 54,
+      "time": "6/8",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "C | G7 | C | F | C"
+        }
+      ],
+      "style": "balada"
+    },
+    {
+      "file": "greensleeves.cho",
+      "title": "Greensleeves",
+      "artist": "Tradicional",
+      "key": "Am",
+      "tempo": 60,
+      "time": "6/8",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "Am | C | G | Em"
+        },
+        {
+          "name": "Coro",
+          "bars": "Am | G | F | E"
+        }
+      ],
+      "style": "folk"
+    },
+    {
+      "file": "casa-del-sol-naciente.cho",
+      "title": "The House of the Rising Sun",
+      "artist": "Tradicional",
+      "key": "Am",
+      "tempo": 66,
+      "time": "6/8",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "Am | C | D | F | Am | Am | C | E | Am | E | Am"
+        }
+      ],
+      "style": "folk"
+    },
+    {
+      "file": "scarborough-fair.cho",
+      "title": "Scarborough Fair",
+      "artist": "Tradicional",
+      "key": "Em",
+      "tempo": 96,
+      "time": "3/4",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "Em | D | Em | Em | G | Em"
+        },
+        {
+          "name": "Coro",
+          "bars": "G | D | Em"
+        }
+      ],
+      "style": "folk"
+    },
+    {
+      "file": "auld-lang-syne.cho",
+      "title": "Auld Lang Syne",
+      "artist": "Tradicional",
+      "key": "G",
+      "tempo": 88,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "G | G/B | C | G | G/D | Em | A7 | D"
+        }
+      ],
+      "style": "folk"
+    },
+    {
+      "file": "oh-susanna.cho",
+      "title": "Oh! Susanna",
+      "artist": "Stephen Foster",
+      "key": "D",
+      "tempo": 120,
+      "time": "2/4",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "D | D | A7 | D"
+        },
+        {
+          "name": "Coro",
+          "bars": "D | A7 | D"
+        }
+      ],
+      "style": "folk"
+    },
+    {
+      "file": "jingle-bells.cho",
+      "title": "Jingle Bells",
+      "artist": "James Lord Pierpont",
+      "key": "G",
+      "tempo": 120,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Coro",
+          "bars": "G | G | G | G | C | D7 | G"
+        }
+      ],
+      "style": "pop"
+    },
+    {
+      "file": "cuatro-acordes.cho",
+      "title": "Cuatro acordes",
+      "artist": "PianoLab",
+      "key": "C",
+      "tempo": 100,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "C G | Am F | C G | F C"
+        },
+        {
+          "name": "Coro",
+          "bars": "F | C | G | Am"
+        }
+      ],
+      "style": "pop"
+    },
+    {
+      "file": "cielo-abierto.cho",
+      "title": "Cielo abierto",
+      "artist": "PianoLab",
+      "key": "D",
+      "tempo": 72,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Verso 1",
+          "bars": "D | A/C# | Bm | Bm/A | G | D/F# | Em7 | A7sus4 | A7"
+        },
+        {
+          "name": "Coro",
+          "bars": "G | D/F# | Em | A | Bm | G | Asus4 | A"
+        },
+        {
+          "name": "Puente",
+          "bars": "Gadd9 | D | Bm7 | A"
+        }
+      ],
+      "style": "balada"
+    },
+    {
+      "file": "lluvia-en-menor.cho",
+      "title": "Lluvia en menor",
+      "artist": "PianoLab",
+      "key": "Dm",
+      "tempo": 84,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "Dm | Bb | F | C | Dm | Em7b5 | A7"
+        },
+        {
+          "name": "Coro",
+          "bars": "Dm | A | Bb | Gm | A7"
+        }
+      ],
+      "style": "balada"
+    },
+    {
+      "file": "vals-de-la-tarde.cho",
+      "title": "Vals de la tarde",
+      "artist": "PianoLab",
+      "key": "F",
+      "tempo": 132,
+      "time": "3/4",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "Fmaj7 | Gm7 | C7 | Fmaj7 | D7 | Gm7 | C7"
+        },
+        {
+          "name": "Coro",
+          "bars": "F | Bb | C7 | F"
+        }
+      ],
+      "style": "vals"
+    },
+    {
+      "file": "canon-en-re.txt",
+      "title": "Canon en Re",
+      "artist": "Johann Pachelbel",
+      "key": "D",
+      "tempo": 60,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Tema",
+          "bars": "D | A/C# | Bm | F#m/A | G | D/F# | G | A"
+        },
+        {
+          "name": "Variación",
+          "bars": "D | A | Bm | F#m | G | D | G | A"
+        }
+      ],
+      "style": "clasico"
+    },
+    {
+      "file": "blues-en-do.txt",
+      "title": "Blues de 12 compases en Do",
+      "artist": "PianoLab",
+      "key": "C",
+      "tempo": 110,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Blues",
+          "bars": "C7 | F7 | C7 | C7 | F7 | F7 | C7 | C7 | G7 | F7 | C7 | G7"
+        }
+      ],
+      "style": "blues"
+    },
+    {
+      "file": "cadencia-andaluza.txt",
+      "title": "Cadencia andaluza",
+      "artist": "PianoLab",
+      "key": "Am",
+      "tempo": 100,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Cadencia",
+          "bars": "Am | G | F | E | Am | G | F | E"
+        }
+      ],
+      "style": "pop"
+    },
+    {
+      "file": "dos-cinco-uno.txt",
+      "title": "Dos cinco uno",
+      "artist": "PianoLab",
+      "key": "C",
+      "tempo": 90,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Canción",
+          "bars": "Dm7 | G7 | Cmaj7 | Cmaj7 | Am7 D7 | Dm7 G7 | Cmaj7 A7 | Dm7 G7"
+        }
+      ],
+      "style": "blues"
+    },
+    {
+      "file": "pop-en-latina.txt",
+      "title": "Pop en notación latina",
+      "artist": "PianoLab",
+      "key": "Do",
+      "tempo": 96,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Verso",
+          "bars": "Do | Lam | Fa | Sol | Do | Do | Fa | Sol7"
+        }
+      ],
+      "style": "pop"
+    },
+    {
+      "file": "blues-menor.txt",
+      "title": "Blues menor en La",
+      "artist": "PianoLab",
+      "key": "Am",
+      "tempo": 100,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Canción",
+          "bars": "Am | Am | Am | N.C. | Dm | Dm | Am | Am | F | E7 | Am | E7"
+        }
+      ],
+      "style": "blues"
+    },
+    {
+      "file": "himno-de-la-alegria.txt",
+      "title": "Himno de la alegría",
+      "artist": "Ludwig van Beethoven",
+      "key": "D",
+      "tempo": 108,
+      "time": "4/4",
+      "sections": [
+        {
+          "name": "Tema",
+          "bars": "D | D | D A7 | D | D | D/F# | A7 | D"
+        }
+      ],
+      "style": "clasico"
+    },
+    {
+      "file": "balada-en-seis-octavos.txt",
+      "title": "Balada en seis octavos",
+      "artist": "PianoLab",
+      "key": "Em",
+      "tempo": 66,
+      "time": "6/8",
+      "sections": [
+        {
+          "name": "Intro",
+          "bars": "Em | C | G | D/F#"
+        },
+        {
+          "name": "Estrofa",
+          "bars": "Em | Em/D | C | B7 | Em | C | D | Em"
+        }
+      ],
+      "style": "balada"
+    }
+  ]
+}

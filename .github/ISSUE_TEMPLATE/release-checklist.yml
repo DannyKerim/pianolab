@@ -1,0 +1,36 @@
+name: Checklist de release
+description: Limpieza previa a publicar una versión (apartado 9.3 del plan).
+title: 'Release vX.Y.Z'
+labels: ['tipo:docs']
+body:
+  - type: checkboxes
+    id: documentacion
+    attributes:
+      label: Documentación
+      options:
+        - label: Etiqueta `pre-limpieza-vX` creada.
+        - label: Notas de `docs/dev/handoff/` movidas a la rama `archive/dev-notes` y eliminadas de `main`.
+        - label: '`docs/dev/fases/` revisado: completadas marcadas, lo obsoleto archivado.'
+        - label: '`CLAUDE.md` y los anidados depurados, sin tareas pendientes ni referencias a sesiones.'
+        - label: README con capturas, demo, instalación, stack, licencia y créditos.
+        - label: CHANGELOG revisado.
+        - label: CONTRIBUTING y guía de usuario al día.
+  - type: checkboxes
+    id: codigo
+    attributes:
+      label: Código
+      options:
+        - label: Cero TODO, FIXME o HACK sin issue asociado.
+        - label: Cero `console.log` de depuración.
+        - label: Sin código muerto, dependencias ni assets sin uso.
+        - label: Sin archivos de prueba manual, grabaciones temporales ni configuraciones locales.
+        - label: Textos de la UI revisados ortográficamente.
+  - type: checkboxes
+    id: repositorio
+    attributes:
+      label: Repositorio
+      options:
+        - label: Versión actualizada en `package.json`.
+        - label: Etiqueta de la versión creada por el usuario desde su equipo, si la quiere (sin releases automáticas, ADR 0030).
+        - label: Issues y milestone de la versión cerrados o movidos.
+        - label: Visibilidad del repo revisada.

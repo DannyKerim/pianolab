@@ -1,0 +1,10 @@
+{title: Himno de la alegría}
+{artist: Ludwig van Beethoven}
+{key: D}
+{style: clasico}
+{tempo: 108}
+{time: 4/4}
+
+Tema:
+| D | D | D A7 | D |
+| D | D/F# | A7 | D |

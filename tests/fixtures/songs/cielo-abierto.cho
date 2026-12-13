@@ -1,0 +1,23 @@
+{title: Cielo abierto}
+{artist: PianoLab}
+{key: D}
+{style: balada}
+{tempo: 72}
+{time: 4/4}
+
+{start_of_verse: Verso 1}
+[D]Amanece sobre el [A/C#]mar
+[Bm]y la casa [Bm/A]duerme en paz
+[G]cada luz es un [D/F#]gesto
+[Em7]que me lleva [A7sus4]a tu lado [A7]
+{end_of_verse}
+
+{start_of_chorus}
+[G]Cielo [D/F#]abierto [Em]sobre [A]mí
+[Bm]nada falta [G]si estás [Asus4]aquí [A]
+{end_of_chorus}
+
+{start_of_bridge}
+[Gadd9]Un instante [D]basta
+[Bm7]para volver [A]
+{end_of_bridge}

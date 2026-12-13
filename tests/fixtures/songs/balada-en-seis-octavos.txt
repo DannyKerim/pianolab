@@ -1,0 +1,13 @@
+{title: Balada en seis octavos}
+{artist: PianoLab}
+{key: Em}
+{style: balada}
+{tempo: 66}
+{time: 6/8}
+
+[Intro]
+| Em | C | G | D/F# |
+
+[Estrofa]
+| Em | Em/D | C | B7 |
+| Em | C | D | Em |

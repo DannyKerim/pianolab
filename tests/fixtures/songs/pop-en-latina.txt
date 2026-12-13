@@ -1,0 +1,10 @@
+{title: Pop en notación latina}
+{artist: PianoLab}
+{key: Do}
+{style: pop}
+{tempo: 96}
+{time: 4/4}
+
+[Verso]
+| Do | Lam | Fa | Sol |
+| Do | % | Fa | Sol7 |

@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+@import './ui/theme/tokens.css';
+
+@theme inline {
+  --color-bg: var(--pl-bg);
+  --color-surface: var(--pl-surface);
+  --color-surface-2: var(--pl-surface-2);
+  --color-line: var(--pl-line);
+  --color-fg: var(--pl-fg);
+  --color-muted: var(--pl-muted);
+  --color-accent: var(--pl-accent);
+  --color-accent-soft: var(--pl-accent-soft);
+  --color-on-accent: var(--pl-on-accent);
+  --color-hand-right: var(--pl-hand-right-ink);
+  --color-hand-left: var(--pl-hand-left-ink);
+  --color-ok: var(--pl-ok);
+  --color-partial: var(--pl-partial);
+  --color-error: var(--pl-error);
+  --color-neutral: var(--pl-neutral);
+  --shadow-card: var(--pl-shadow);
+  --font-sans:
+    system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--pl-bg);
+    color: var(--pl-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--pl-accent);
+    outline-offset: 2px;
+  }
+
+  dialog::backdrop {
+    background: rgb(8 9 12 / 0.5);
+  }
+}
